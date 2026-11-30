@@ -1,0 +1,156 @@
+/* Fuller layouts, tools, mobile fixes */
+
+.sm2 {
+  font-size: 13px;
+}
+.card h3 {
+  font-size: 17px;
+}
+.grow {
+  flex: 1 1 220px;
+}
+.grow input {
+  flex: 1;
+  width: 100%;
+}
+.w70 {
+  width: 78px;
+}
+.sg {
+  margin-bottom: 0;
+}
+.tool {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.tool input {
+  flex: 1 1 220px;
+  width: auto;
+}
+.tool select {
+  width: auto;
+  flex: 0 0 auto;
+}
+.two {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 14px;
+  margin-top: 22px;
+  align-items: stretch;
+}
+.stack {
+  display: grid;
+  gap: 14px;
+}
+.br {
+  margin-bottom: 18px;
+}
+.br:last-child {
+  margin-bottom: 0;
+}
+.br .row {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+.tk {
+  position: relative;
+  overflow: visible;
+}
+.tk u {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 2px;
+  background: var(--tx);
+  opacity: .65;
+  border-radius: 2px;
+}
+.chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.chip2 {
+  padding: 5px 11px;
+  border-radius: 99px;
+  background: var(--sf2);
+  font-size: 13px;
+  color: var(--tx2);
+}
+.chip2 b {
+  color: var(--tx);
+}
+.k2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+.pg.mini {
+  height: 4px;
+  margin-top: 5px;
+  width: 90px;
+}
+.gl {
+  align-items: stretch;
+}
+.gl + .card {
+  margin-top: 0;
+}
+.wi {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 12px 28px;
+}
+.wi label {
+  justify-content: space-between;
+  margin: 0;
+}
+.cv {
+  font-size: 46px;
+  font-weight: 800;
+  letter-spacing: -.03em;
+  color: var(--ac);
+  margin-top: 10px;
+  line-height: 1;
+}
+input[type=search] {
+  -webkit-appearance: none;
+  appearance: none;
+}
+@media (max-width: 900px) {
+  .two {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 520px) {
+  .kpis.k3 {
+    grid-template-columns: 1fr 1fr;
+  }
+  .kpis.k3 > .kpi:last-child:nth-child(odd) {
+    grid-column: span 2;
+  }
+  .win .kpis.k3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .tab {
+    flex: 1;
+    padding: 10px 6px;
+  }
+  .wi {
+    grid-template-columns: 1fr;
+  }
+}
+.inl .w90 {
+  width: 92px;
+}
+.inl .w70,
+.row .w70 {
+  width: 78px;
+  flex: none;
+}
+.wi label > span:first-child {
+  flex: 1;
+}
+.stack {
+  align-content: start;
+}
