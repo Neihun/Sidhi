@@ -1,0 +1,120 @@
+/* Theme-switch transition and compact scores view */
+
+html.nt,
+html.nt *,
+html.nt *::before,
+html.nt *::after {
+  transition: none !important;
+}
+.cmp {
+  padding: 16px;
+}
+.cmp .kpis {
+  gap: 10px;
+}
+.cmp .kpi {
+  padding: 8px 12px;
+  border-radius: 10px;
+}
+.cmp .kpi small {
+  font-size: 12px;
+}
+.cmp .kpi b {
+  font-size: 20px;
+  margin-top: 0;
+}
+.cmp .tbl th {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+.cmp .tbl td {
+  padding: 5px 10px;
+  font-size: 14px;
+}
+.cmp input,
+.cmp select {
+  height: 32px;
+  font-size: 14px;
+  padding: 0 10px;
+  border-radius: 8px;
+}
+.cmp .w70 {
+  width: 64px;
+}
+.cmp .b {
+  padding: 0 12px;
+  height: 32px;
+  font-size: 14px;
+}
+.cmp .b.sm {
+  height: 28px;
+  padding: 0 10px;
+  font-size: 13px;
+}
+.cmp .add {
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 12px;
+}
+
+/* Live summary window on the Subjects page (same look as the intro preview) */
+.win.live {
+  animation: none;
+  margin-bottom: 22px;
+}
+.win.live .mrow,
+.win.live .pg i,
+.win.live .fl {
+  animation: none;
+}
+button.mrow {
+  width: 100%;
+  background: none;
+  border: 0;
+  border-top: 1px solid var(--bd);
+  border-radius: 0;
+  text-align: left;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+button.mrow:hover {
+  background: var(--sf2);
+}
+.win.live .callouts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--bd);
+}
+.win.live .fl {
+  position: static;
+  display: flex;
+  flex: 1 1 220px;
+  box-shadow: none;
+}
+/* Subjects page: Overall GWA card is a plain card (no yellow highlight) */
+.win.live .kpi.hl {
+  background: var(--sf);
+  border-color: var(--bd);
+  color: inherit;
+}
+.win.live .kpi.hl small {
+  color: var(--tx2);
+}
+/* Subjects page window: neutral shadow (no yellow glow) */
+.win.live {
+  box-shadow: var(--sh);
+}
+
+/* Final (combined) grade card */
+.kpi.fin {
+  border-color: var(--ac);
+}
+
+/* Midterm / Finals switch on the Scores and Attendance tabs */
+.tm { display: flex; background: var(--sf2); border-radius: 12px; padding: 4px; margin-bottom: 14px; max-width: 360px; }
+.tm button { flex: 1; height: 38px; border: 0; border-radius: 9px; background: none; color: var(--tx2); font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; }
+.tm button.on { background: var(--sf); color: var(--tx); box-shadow: 0 1px 3px rgba(0, 0, 0, .18); }
