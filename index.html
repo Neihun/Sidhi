@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sidhi – Track every score. Know your grade. Reach your goal.</title>
+
+  <!-- Apply saved theme before first paint to avoid a flash -->
+  <script>
+    var t;
+    try { t = localStorage.getItem('sidhi.theme') || localStorage.getItem('hash.theme'); } catch (e) {}
+    document.documentElement.dataset.theme =
+      t || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light');
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Order matters: later files override earlier ones -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/polish.css">
+</head>
+<body>
+  <header id="top">
+    <div class="w">
+      <button class="brand" data-go="home"><span class="mk">S</span>Sidhi</button>
+      <div class="r"><div class="tg" data-seg></div></div>
+    </div>
+  </header>
+  <aside id="side"></aside>
+  <div id="appbar"></div>
+  <main id="app"></main>
+  <nav id="tab"></nav>
+
+  <dialog id="dlg">
+    <h3>New subject</h3>
+    <label>Subject name<input id="sn" placeholder="e.g. SMBUSCO" maxlength="40"></label>
+    <label>Units<input id="su" type="number" min="0" step="any" value="3"></label>
+    <div class="row sp">
+      <button class="b" data-act="closeDlg">Cancel</button>
+      <button class="b p" data-act="makeSub">Add subject</button>
+    </div>
+  </dialog>
+
+  <dialog id="rdlg">
+    <h3 id="rt1"></h3>
+    <div id="rbody"></div>
+    <p id="rerr" class="er" role="alert" style="min-height:20px;margin:2px 0 12px;font-size:14px"></p>
+    <div class="row sp">
+      <button class="b" data-act="closeRdlg">Cancel</button>
+      <button class="b p" data-act="addRec">Add</button>
+    </div>
+  </dialog>
+
+  <dialog id="cf" class="cf" aria-labelledby="cft">
+    <h3 id="cft"></h3>
+    <div id="cfb"></div>
+    <div class="row sp">
+      <button class="b" id="cfn" type="button">Cancel</button>
+      <button class="b p" id="cfy" type="button">Confirm</button>
+    </div>
+  </dialog>
+
+  <input id="imp" type="file" accept="application/json,.json" data-f="imp" hidden>
+  <div id="toast" class="toast" role="status"></div>
+
+  <!-- Plain scripts share one global scope, so keep this order -->
+  <script src="js/state.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/grading.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/subject-tabs.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/actions.js"></script>
+  <script src="js/events.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
